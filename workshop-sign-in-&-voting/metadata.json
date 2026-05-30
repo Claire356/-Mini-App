@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Sign-In & Voting",
+  "description": "A beautiful dark-themed glassmorphism sign-in and voting web application for the Vibe Coding 2026 workshop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
